@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CAPrac</string>
+    <string name="university_name">Lovely Professional University</string>
+    <string name="student_name_hint">Enter Student Name</string>
+    <string name="registration_number_hint">Enter Registration Number</string>
+    <string name="submit_button">Submit</string>
+    <string name="reset_button">Reset</string>
+    <string name="student_image">Student image</string>
+</resources>
